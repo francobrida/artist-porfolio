@@ -5,10 +5,12 @@ import dj from '../../../storage/photos/gallery-dj.jpg';
 import guitar from '../../../storage/photos/gallery-guitar.jpg';
 import portrait from '../../../storage/photos/gallery-portrait.jpg';
 import apc from '../../../storage/photos/gallery-apc.jpg';
+import macarena from '../../../storage/photos/gallery-macarena.jpg';
 
 const slides = [
   { src: liveSetup, alt: 'Franco Brida Live Setup' },
   { src: dj, alt: 'Franco Brida en vivo' },
+  { src: macarena, alt: 'Franco Brida tocando la guitarra en Macarena' },
   { src: guitar, alt: 'Franco Brida con guitarra' },
   { src: portrait, alt: 'Retrato Franco Brida' },
   { src: apc, alt: 'Franco Brida con APC40' },
